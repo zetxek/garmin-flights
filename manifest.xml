@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<iq:manifest xmlns:iq="com.garmin.iq" version="3">
+  <iq:application entry="GarminFlightsApp" id="a3f9b2c1-4e5d-6f7a-8b9c-0d1e2f3a4b5c" launchType="Watch" minApiLevel="3.0.0" name="@Strings.AppName" type="watch-app" version="1.0.0">
+    <iq:products>
+      <iq:product id="fenix8"/>
+      <iq:product id="fenix8s"/>
+      <iq:product id="fenix8solar"/>
+      <iq:product id="fenix7"/>
+      <iq:product id="fenix7s"/>
+      <iq:product id="fenix7x"/>
+      <iq:product id="vivoactive5"/>
+      <iq:product id="fr965"/>
+      <iq:product id="fr265"/>
+    </iq:products>
+    <iq:permissions>
+      <iq:uses-permission id="Communications"/>
+      <iq:uses-permission id="Location"/>
+      <iq:uses-permission id="Internet"/>
+    </iq:permissions>
+    <iq:languages>
+      <iq:language id="eng"/>
+    </iq:languages>
+    <iq:background>
+      <iq:delegate class="GarminFlightsBackground"/>
+    </iq:background>
+  </iq:application>
+</iq:manifest>
