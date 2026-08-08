@@ -1,0 +1,19 @@
+<resources>
+  <string id="AppName">Flights</string>
+  <string id="Loading">Loading flights...</string>
+  <string id="NoFlights">No flights nearby</string>
+  <string id="ErrorNetwork">Network error</string>
+  <string id="FlightHeader">Flights Overhead</string>
+  <string id="LabelFrom">From</string>
+  <string id="LabelTo">To</string>
+  <string id="LabelAlt">ALT</string>
+  <string id="LabelSpd">SPD</string>
+  <string id="LabelVspd">VSPD</string>
+  <string id="LabelHdg">HDG</string>
+  <string id="LabelAirline">Airline</string>
+  <string id="LabelType">Type</string>
+  <string id="UnitFt">ft</string>
+  <string id="UnitKts">kts</string>
+  <string id="UnitFpm">fpm</string>
+  <string id="UnitDeg">°</string>
+</resources>
